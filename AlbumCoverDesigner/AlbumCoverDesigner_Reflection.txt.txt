@@ -1,0 +1,13 @@
+﻿In the LineUp class, the toString method is overridden so that it returns the char array the way we want it. I’ve used a for loop in order to concatenate the string so that it includes spaces between inputs. Since the for loop adds a space at the end of the String Musicians I used .trim in the return to rectify this.
+
+
+In the DraftCover class to write the getNumGood method I used a for loop to go through both the suggestion and solution to do this I called the getMusician method to get each index. Then I used an if statement to compare if they were the same as well as increment how many letters are in the correct position.  In the getNumTooLeft and getNumTooRight, I used the same principle but with nested loops to check which indexes in the suggestion were either too left or too right and respectively incremented the count which will then be outputted to the player. Then the isCorrect method here calls the getNumGood() to check whether the suggestion is the solution. Also, the toString method is overridden in order to show the player how many letters are good or too left or too right.
+
+
+In the AlbumCoverGame class, there are two constructors one with a solution as a parameter and another that randomly generates a solution which uses a random object. The testDraftCover method calls isCorrect from the draft cover class checking whether the suggestion is correct. The getPreviousDraftCovers provides previous attempts and stores the latest attempt using a linked list. For it, I used a while loop as it is an unknown amount of items to loop over and I also used concatenation in order to return the LinkedList in the required way.
+
+
+In the LinkedList class, I implemented a linked list data structure to store previous attempts in order to do this I used a while loop as we are iterating over an unknown number of items, this class also contains an add method. In the class Node, I used a constructor with one parameter to store an attempt in the linked list. There are 2 getters to get the value stored and the next node. These are used throughout the program when the linked list is being iterated over.
+
+
+In the album cover CLI there are 2 methods, main and playGame, since we don’t know how many times the user will attempt the game I have used nested while loops. The user enters a lineup for the draft cover which is then validated to make sure the program can continue. If the entered lineup matches the randomly generated solution then “Congratulations!” will be outputted. Otherwise, the game will continue and the user will need to keep entering lineups. There are also counts and an in loop so the game runs in order, correctly and can be repeated.

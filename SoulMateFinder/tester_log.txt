@@ -1,0 +1,228 @@
+Testing most recent SoulmateFinder file: "SoulmateFinder.java"
+
+Compiling javac *.java
+
+Tester output follows.
+
+Tests available to students
+
+Running testQ0_MainClass
+
+  Test passed
+
+Running testQ1_00OverlappingJourneysMethod
+
+  Test passed
+
+Running testQ1_01OverlappingJourneysMethod
+
+  Test passed
+
+Running testQ1_02OverlappingJourneysMethod
+
+  Test passed
+
+Running testQ1_03OverlappingJourneysMethod
+
+  Test passed
+
+Running testQ2_00GetTravellersMethod
+
+  Test passed
+
+Running testQ2_01GetTravellersMethod
+
+  Test passed
+
+Running testQ2_02GetTravellersMethod
+
+  Test passed
+
+Running testQ2_03GetTravellersMethod
+
+  Test passed
+
+Running testQ3_00MainMethod
+
+  Test passed
+
+Running testQ3_01MainMethod
+
+  Test passed
+
+Running testQ3_02MainMethod
+
+  Test passed
+
+Running testQ3_03MainMethod
+
+  Test passed
+
+Running testQ4_01OverlappingLongJourneysMethod
+
+  Test passed
+
+Running testQ4_02OverlappingLongJourneysMethod
+
+  Test passed
+
+Running testQ5_01ReadingFiles
+
+  Test passed
+
+Running testQ5_02ReadingFiles
+
+  Test passed
+
+Hidden tests
+
+Running testQ1_01OverlappingJourneysMethodExtra
+
+  After calling
+
+      Boolean b0 = SoulmateFinder.overlappingJourneys(15, 16, 13, 14);
+
+  expected the result of SoulmateFinder.overlappingJourneys(15, 16, 13, 14) to be false because the journeys don't overlap. Instead the call returned true.
+
+Running testQ1_02OverlappingJourneysMethodExtra
+
+  Test passed
+
+Running testQ1_03OverlappingJourneysMethodExtra
+
+  Test passed
+
+Running testQ1_04OverlappingJourneysMethodExtra
+
+  After calling
+
+      Boolean b0 = SoulmateFinder.overlappingJourneys(12, 13, 10, 12);
+
+  expected the result of SoulmateFinder.overlappingJourneys(12, 13, 10, 12) to be false because the journeys don't overlap. Instead the call returned true.
+
+Running testQ1_05OverlappingJourneysMethodExtra
+
+  Test passed
+
+Running testQ2_01GetTravellersMethodExtra
+
+  Test passed
+
+Running testQ2_02GetTravellersMethodExtra
+
+  Test passed
+
+Running testQ2_03GetTravellersMethodExtra
+
+  Test passed
+
+Running testQ2_04GetTravellersMethodExtra
+
+  Test passed
+
+Running testQ3_03MainMethodExtra
+
+  Test passed
+
+Running testQ3_04MainMethodExtra
+
+  Test passed
+
+Running testQ3_05MainMethod
+
+  Test failed!
+
+  Failing interaction:
+  > Where did your journey start: 
+  < 19
+  > Where did your journey end: 
+  < 21
+  > Enter the overall number of travellers on the train: 
+  < 3
+  > Enter the traveller's name: 
+  < Browden
+  > Enter the boarding station: 
+  < 20
+  > Enter the exit station: 
+  < 22
+  > Browden might be the soulmate.
+  > Enter the traveller's name: 
+  < Zekic
+  > Enter the boarding station: 
+  < 17
+  > Enter the exit station: 
+  < 18
+  > Zekic might be the soulmate.
+
+  Expected 'Zekic is not the soulmate.'
+
+Running testQ4_01OverlappingLongJourneysMethodExtra
+
+  Test passed
+
+Running testQ4_02OverlappingLongJourneysMethodExtra
+
+  Test passed
+
+Running testQ4_03OverlappingLongJourneysMethodExtra
+
+  Test passed
+
+Running testQ4_04OverlappingLongJourneysMethodExtra
+
+  Test passed
+
+Running testQ4_05OverlappingLongJourneysMethodExtra
+
+  After calling
+
+      Boolean b0 = SoulmateFinder.overlappingLongJourneys(10, 15, 1, 6, 2);
+
+  expected the result of SoulmateFinder.overlappingLongJourneys(10, 15, 1, 6, 2) to be false because the journeys don't overlap. Instead the call returned true.
+
+Running testQ4_06OverlappingLongJourneysMethodExtra
+
+  Test passed
+
+Running testQ4_07OverlappingLongJourneysMethodExtra
+
+  After calling
+
+      Boolean b0 = SoulmateFinder.overlappingLongJourneys(20, 25, 18, 21, 3);
+
+  expected the result of SoulmateFinder.overlappingLongJourneys(20, 25, 18, 21, 3) to be false because the journeys don't overlap. Instead the call returned true.
+
+Running testQ4_08OverlappingLongJourneysMethodExtra
+
+  Test passed
+
+Running testQ5_01ReadingFilesExtra
+
+  Test failed!
+
+  Failing interaction:
+  $ java SoulmateFinder access-log-3.txt
+  > Where did your journey start: 
+  < 9
+  > Where did your journey end: 
+  < 15
+  > Browden might be the soulmate.
+  > Sabanov might be the soulmate.
+
+  Expected 'Llondra might be the soulmate.'
+
+Running testQ5_02ReadingFilesExtra
+
+  Test failed!
+
+  Failing interaction:
+  $ java SoulmateFinder notafile.txt access-log-1.txt
+  > Where did your journey start: 
+  < 9
+  > Where did your journey end: 
+  < 11
+  > Error file not found: java.io.FileNotFoundException: notafile.txt (No such file or directory)
+
+  Expected 'WARNING: notafile.txt not found.'
+
+Tests failed
